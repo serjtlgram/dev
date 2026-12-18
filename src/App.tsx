@@ -310,15 +310,15 @@ const LOCALIZED_PROJECTS: Record<string, { id: string; title: string; category: 
       gradient: "from-emerald-500 to-teal-800"
     },
     {
-      id: "strike-map",
-      title: "RF Strike Map",
-      category: "Defense Analytics",
-      description: "An ultra-responsive temporal mapping suite visualizing strategic operations against high-value targets. Renders thousands of interactive coordinate tracks.",
-      techSpecs: "Leaflet Map Engine, custom GPU-accelerated Canvas overlay layer, GeoJSON real-time stream parsing, instant automatic spatial validation algorithms.",
-      link: "https://sanctions-two.vercel.app/",
-      alternativeLink: "https://serjtlgram.github.io/strike-map/",
-      stats: { "tracking": "3200+", "fps": "60.0", "latency": "Realtime" },
-      gradient: "from-red-500 to-rose-900"
+      id: "stickers-bot",
+      title: "Sticker Lab — Video Sticker Maker",
+      category: "Telegram Bot & Mini App",
+      description: "Turn any video or GIF into a native Telegram video sticker in seconds — right inside the messenger. Visual trimming timeline, 1:1 crop with transparent background, pack manager with drag-and-drop reordering, emoji binding and one-tap publishing to your own sticker sets.",
+      techSpecs: "React 19, TypeScript, Tailwind CSS v4, in-browser FFmpeg.wasm + WebCodecs VP9 encoder, custom WebM alpha muxer, GIF decoder, TGCloud Serverless (SQLite), Telegram Stars payments, Bot API sticker sets.",
+      link: "https://t.me/V1deoStickerbot",
+      alternativeLink: "https://app9078044495.tgcloud.ai/",
+      stats: { "format": "WebM VP9", "encode": "On-device", "payments": "TG Stars" },
+      gradient: "from-pink-500 via-violet-500 to-cyan-500"
     },
     {
       id: "van-gogh",
@@ -406,15 +406,15 @@ const LOCALIZED_PROJECTS: Record<string, { id: string; title: string; category: 
       gradient: "from-emerald-500 to-teal-800"
     },
     {
-      id: "strike-map",
-      title: "Mapa de Impactos en RF",
-      category: "Mapeo Estratégico",
-      description: "Mapa temporal responsivo que visualiza operaciones defensivas clave. Procesa miles de trayectorias geográficas en tiempo real.",
-      techSpecs: "Motor Leaflet.js, capa Canvas acelarada por GPU, análisis de flujos GeoJSON, motores de validación espacial de baja latencia.",
-      link: "https://sanctions-two.vercel.app/",
-      alternativeLink: "https://serjtlgram.github.io/strike-map/",
-      stats: { "nodos": "3200+", "fps": "60.0", "actualiz": "Realtime" },
-      gradient: "from-red-500 to-rose-900"
+      id: "stickers-bot",
+      title: "Sticker Lab — Creador de stickers de video",
+      category: "Telegram Bot & Mini App",
+      description: "Convierte cualquier video o GIF en un sticker de video nativo de Telegram en segundos, directamente en el mensajero. Línea de tiempo visual para recortar, encuadre 1:1 con fondo transparente, gestor de packs con reordenación arrastrando, asignación de emojis y publicación con un toque.",
+      techSpecs: "React 19, TypeScript, Tailwind CSS v4, FFmpeg.wasm en el navegador + codificador WebCodecs VP9, muxer WebM con canal alfa, decodificador GIF, TGCloud Serverless (SQLite), pagos con Telegram Stars, Bot API sticker sets.",
+      link: "https://t.me/V1deoStickerbot",
+      alternativeLink: "https://app9078044495.tgcloud.ai/",
+      stats: { "formato": "WebM VP9", "codificación": "En el dispositivo", "pagos": "TG Stars" },
+      gradient: "from-pink-500 via-violet-500 to-cyan-500"
     },
     {
       id: "van-gogh",
@@ -502,15 +502,15 @@ const LOCALIZED_PROJECTS: Record<string, { id: string; title: string; category: 
       gradient: "from-emerald-500 to-teal-800"
     },
     {
-      id: "strike-map",
-      title: "Mapa de Ataques na RF",
-      category: "Análise de Defesa",
-      description: "Painel dinâmico que mapeia operações estratégicas e táticas contra instalações inimigas. Processa grandes conjuntos de GeoJSON a 60 FPS estáticos.",
-      techSpecs: "Leaflet.js Engine, Canvas de GPU dedicado, feeds geoespaciais em tempo real, validação automatizada de coordenadas.",
-      link: "https://sanctions-two.vercel.app/",
-      alternativeLink: "https://serjtlgram.github.io/strike-map/",
-      stats: { "alvos": "3200+", "fps": "60.0", "delay": "Realtime" },
-      gradient: "from-red-500 to-rose-900"
+      id: "stickers-bot",
+      title: "Sticker Lab — Criador de stickers de vídeo",
+      category: "Telegram Bot & Mini App",
+      description: "Transforme qualquer vídeo ou GIF num sticker de vídeo nativo do Telegram em segundos, direto no mensageiro. Linha do tempo visual para corte, enquadramento 1:1 com fundo transparente, gestor de pacotes com reordenação por arrastar, emojis associados e publicação com um toque.",
+      techSpecs: "React 19, TypeScript, Tailwind CSS v4, FFmpeg.wasm no navegador + codificador WebCodecs VP9, muxer WebM com canal alfa, decodificador GIF, TGCloud Serverless (SQLite), pagamentos com Telegram Stars, Bot API sticker sets.",
+      link: "https://t.me/V1deoStickerbot",
+      alternativeLink: "https://app9078044495.tgcloud.ai/",
+      stats: { "formato": "WebM VP9", "codificação": "No dispositivo", "pagamentos": "TG Stars" },
+      gradient: "from-pink-500 via-violet-500 to-cyan-500"
     },
     {
       id: "van-gogh",
@@ -598,15 +598,15 @@ const LOCALIZED_PROJECTS: Record<string, { id: string; title: string; category: 
       gradient: "from-emerald-500 to-teal-800"
     },
     {
-      id: "strike-map",
-      title: "Карта уражень РФ",
-      category: "OSINT Аналітика",
-      description: "Аналітичний картографічний комплекс, що візуалізує оборонні операції по військових об'єктах РФ. Опрацьовує тисячі векторних координат.",
-      techSpecs: "Движок Leaflet, прискорений рендеринг через GPU Canvas, парсинг GeoJSON потоків у реальному часі, миттєва гео-валідація.",
-      link: "https://sanctions-two.vercel.app/",
-      alternativeLink: "https://serjtlgram.github.io/strike-map/",
-      stats: { "об'єкти": "3200+", "кадрів": "60.0", "оновлення": "Realtime" },
-      gradient: "from-red-500 to-rose-900"
+      id: "stickers-bot",
+      title: "Sticker Lab — Конструктор відеостікерів",
+      category: "Telegram Bot & Mini App",
+      description: "Перетворює будь-яке відео чи GIF на нативний відеостікер Telegram за лічені секунди — прямо в месенджері. Візуальна таймлайн-обрізка, кадрування 1:1 з прозорим фоном, менеджер паків із перетягуванням порядку, прив'язка емодзі та публікація у власні стікерпаки в один дотик.",
+      techSpecs: "React 19, TypeScript, Tailwind CSS v4, FFmpeg.wasm у браузері + WebCodecs VP9 енкодер, власний WebM alpha-муксер, GIF-декодер, TGCloud Serverless (SQLite), оплата Telegram Stars, Bot API sticker sets.",
+      link: "https://t.me/V1deoStickerbot",
+      alternativeLink: "https://app9078044495.tgcloud.ai/",
+      stats: { "формат": "WebM VP9", "кодування": "На пристрої", "оплата": "TG Stars" },
+      gradient: "from-pink-500 via-violet-500 to-cyan-500"
     },
     {
       id: "van-gogh",
@@ -694,15 +694,15 @@ const LOCALIZED_PROJECTS: Record<string, { id: string; title: string; category: 
       gradient: "from-emerald-500 to-teal-800"
     },
     {
-      id: "strike-map",
-      title: "Карта поражений РФ",
-      category: "OSINT Аналитика",
-      description: "Аналитический картографический комплекс, визуализирующий оборонные операции по военным объектам РФ. Обрабатывает тысячи векторных координат.",
-      techSpecs: "Движок Leaflet, вскрытый рендеринг через GPU Canvas, парсинг GeoJSON потоков в реальном времени, мгновенная гео-валидация.",
-      link: "https://sanctions-two.vercel.app/",
-      alternativeLink: "https://serjtlgram.github.io/strike-map/",
-      stats: { "объекты": "3200+", "кадров": "60.0", "обновление": "Realtime" },
-      gradient: "from-red-500 to-rose-900"
+      id: "stickers-bot",
+      title: "Sticker Lab — Конструктор видеостикеров",
+      category: "Telegram Bot & Mini App",
+      description: "Превращает любое видео или GIF в нативный видеостикер Telegram за считанные секунды — прямо в мессенджере. Визуальная таймлайн-обрезка, кадрирование 1:1 с прозрачным фоном, менеджер паков с перетаскиванием порядка, привязка эмодзи и публикация в собственные стикерпаки в одно касание.",
+      techSpecs: "React 19, TypeScript, Tailwind CSS v4, FFmpeg.wasm в браузере + WebCodecs VP9 энкодер, собственный WebM alpha-муксер, GIF-декодер, TGCloud Serverless (SQLite), оплата Telegram Stars, Bot API sticker sets.",
+      link: "https://t.me/V1deoStickerbot",
+      alternativeLink: "https://app9078044495.tgcloud.ai/",
+      stats: { "формат": "WebM VP9", "кодирование": "На устройстве", "оплата": "TG Stars" },
+      gradient: "from-pink-500 via-violet-500 to-cyan-500"
     },
     {
       id: "van-gogh",
@@ -1881,43 +1881,55 @@ const AbstractCardBg = ({ projectId, active }: { projectId: string; active: bool
         </svg>
       )}
 
-      {/* Strike Map — red radar sweep */}
-      {projectId === 'strike-map' && (
+      {/* Sticker Lab — floating peeled stickers & sparkles */}
+      {projectId === 'stickers-bot' && (
         <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" className="absolute inset-0 w-full h-full" preserveAspectRatio="xMidYMid slice">
           <defs>
-            <radialGradient id="bg-strike" cx="65%" cy="35%">
-              <stop offset="0%" stopColor="#ef4444" stopOpacity="0.14" />
-              <stop offset="100%" stopColor="#1f0000" stopOpacity="0" />
+            <radialGradient id="bg-stk" cx="70%" cy="30%">
+              <stop offset="0%" stopColor="#d946ef" stopOpacity="0.16" />
+              <stop offset="60%" stopColor="#06b6d4" stopOpacity="0.05" />
+              <stop offset="100%" stopColor="#0a0014" stopOpacity="0" />
             </radialGradient>
-            <radialGradient id="sweep-strike" cx="50%" cy="50%">
-              <stop offset="0%" stopColor="#f87171" stopOpacity="0.22" />
-              <stop offset="100%" stopColor="#ef4444" stopOpacity="0" />
-            </radialGradient>
+            <linearGradient id="stk-a" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#f472b6" stopOpacity="0.35" />
+              <stop offset="100%" stopColor="#8b5cf6" stopOpacity="0.15" />
+            </linearGradient>
+            <linearGradient id="stk-b" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#22d3ee" stopOpacity="0.30" />
+              <stop offset="100%" stopColor="#6366f1" stopOpacity="0.12" />
+            </linearGradient>
           </defs>
-          <rect width="400" height="300" fill="url(#bg-strike)" />
-          {/* Static concentric rings */}
-          <circle cx="300" cy="70" r="40" fill="none" stroke="#f87171" strokeWidth="0.7" strokeOpacity="0.20" />
-          <circle cx="300" cy="70" r="75" fill="none" stroke="#f87171" strokeWidth="0.5" strokeOpacity="0.14" />
-          <circle cx="300" cy="70" r="115" fill="none" stroke="#ef4444" strokeWidth="0.5" strokeOpacity="0.10" />
-          {/* Crosshair */}
-          <line x1="300" y1="30" x2="300" y2="110" stroke="#f87171" strokeWidth="0.5" strokeOpacity="0.22" />
-          <line x1="260" y1="70" x2="340" y2="70" stroke="#f87171" strokeWidth="0.5" strokeOpacity="0.22" />
-          {/* Rotating sweep wedge */}
-          <g style={{ transformOrigin: '300px 70px' }} className="card-bg-radar">
-            <path d="M300 70 L340 40 A50 50 0 0 1 348 90 Z" fill="url(#sweep-strike)" />
+          <rect width="400" height="300" fill="url(#bg-stk)" />
+          {/* Sticker 1 — rounded tile with peeled corner */}
+          <g transform="translate(270 40) rotate(12)">
+            <path d="M0 14 Q0 0 14 0 H66 Q80 0 80 14 V56 L56 80 H14 Q0 80 0 66 Z" fill="url(#stk-a)" stroke="#f9a8d4" strokeOpacity="0.35" strokeWidth="1" />
+            <path d="M80 56 L56 80 Q58 60 80 56 Z" fill="#fdf2f8" fillOpacity="0.25" />
+            <circle cx="28" cy="32" r="4" fill="#fdf2f8" fillOpacity="0.45" />
+            <circle cx="52" cy="32" r="4" fill="#fdf2f8" fillOpacity="0.45" />
+            <path d="M24 50 Q40 64 56 50" fill="none" stroke="#fdf2f8" strokeOpacity="0.45" strokeWidth="3" strokeLinecap="round" />
+            <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -6;0 0" dur="4s" repeatCount="indefinite" />
           </g>
-          {/* Blinking dot */}
-          <circle cx="300" cy="70" r="3" fill="#fca5a5" fillOpacity="0.7">
-            <animate attributeName="r" values="3;6;3" dur="1.8s" repeatCount="indefinite" />
-            <animate attributeName="fill-opacity" values="0.7;0.2;0.7" dur="1.8s" repeatCount="indefinite" />
-          </circle>
-          {/* Scattered hit markers */}
-          <circle cx="170" cy="200" r="2.5" fill="#f87171" fillOpacity="0.30">
-            <animate attributeName="opacity" values="0.3;0.7;0.3" dur="2.3s" repeatCount="indefinite" />
-          </circle>
-          <circle cx="60" cy="100" r="2" fill="#fca5a5" fillOpacity="0.25">
-            <animate attributeName="opacity" values="0.25;0.6;0.25" dur="3.1s" repeatCount="indefinite" />
-          </circle>
+          {/* Sticker 2 — star */}
+          <g transform="translate(330 170) rotate(-10)">
+            <path d="M0 -26 L7 -8 L26 -8 L11 4 L17 23 L0 12 L-17 23 L-11 4 L-26 -8 L-7 -8 Z" fill="url(#stk-b)" stroke="#67e8f9" strokeOpacity="0.35" strokeWidth="1" strokeLinejoin="round" />
+            <animateTransform attributeName="transform" type="rotate" additive="sum" values="0;8;0;-8;0" dur="6s" repeatCount="indefinite" />
+          </g>
+          {/* Sticker 3 — heart */}
+          <g transform="translate(200 230) rotate(-14)">
+            <path d="M0 10 C-22 -6 -14 -26 0 -14 C14 -26 22 -6 0 10 Z" fill="url(#stk-a)" stroke="#f9a8d4" strokeOpacity="0.3" strokeWidth="1" />
+            <animateTransform attributeName="transform" type="scale" additive="sum" values="1;1.12;1" dur="1.6s" repeatCount="indefinite" />
+          </g>
+          {/* Play-frame film strip hint */}
+          <g opacity="0.18" stroke="#c4b5fd" strokeWidth="0.8" fill="none">
+            <rect x="30" y="60" width="90" height="40" rx="6" />
+            <line x1="60" y1="60" x2="60" y2="100" />
+            <line x1="90" y1="60" x2="90" y2="100" />
+            <path d="M40 72 L50 80 L40 88 Z" fill="#c4b5fd" />
+          </g>
+          {/* Sparkles */}
+          <circle cx="240" cy="120" r="2" fill="#f0abfc"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.2s" repeatCount="indefinite" /></circle>
+          <circle cx="120" cy="190" r="1.8" fill="#67e8f9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.8s" repeatCount="indefinite" /></circle>
+          <circle cx="370" cy="110" r="1.5" fill="#fde68a"><animate attributeName="opacity" values="0.3;0.8;0.3" dur="1.9s" repeatCount="indefinite" /></circle>
         </svg>
       )}
 
@@ -1987,7 +1999,7 @@ const getProjectBlobColors = (projectId: string) => {
     'pdr-bot': { blob1: 'bg-blue-500/20', blob2: 'bg-indigo-600/15' },
     'pdr-landing': { blob1: 'bg-emerald-500/20', blob2: 'bg-teal-600/15' },
     'loyalty-bot': { blob1: 'bg-purple-500/20', blob2: 'bg-fuchsia-600/15' },
-    'strike-map': { blob1: 'bg-red-500/20', blob2: 'bg-rose-600/15' },
+    'stickers-bot': { blob1: 'bg-fuchsia-500/20', blob2: 'bg-cyan-500/15' },
     'art-quest': { blob1: 'bg-amber-500/20', blob2: 'bg-yellow-600/15' },
     'van-gogh': { blob1: 'bg-yellow-500/20', blob2: 'bg-blue-600/15' }
   };
@@ -2408,7 +2420,7 @@ const BootPreloader = ({ onComplete }: { onComplete: () => void }) => {
     "[   0.428402 ] Handshake link: OpenAI GPT-4o matrix [PING: 14ms]",
     "[   0.534128 ] Handshake link: Anthropic Claude 3.5 Sonnet [PING: 18ms]",
     "[   0.640108 ] Handshake link: Google Gemini 3.5 Flash [PING: 9ms]",
-    "[   0.729402 ] OSINT Strike Map Temporal GeoJSON Parser... OK.",
+    "[   0.729402 ] Sticker Lab WebM VP9 Alpha Encoder... OK.",
     "[   0.832941 ] Connecting to PDR Ukraine bot remote cluster... OK.",
     "[   0.941208 ] Compiling Tailwind v4 CSS layout tokens...",
     "[   1.042502 ] Aligning planetary UI TechGalaxy node vectors...",
